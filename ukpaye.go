@@ -3,7 +3,9 @@
 //
 // Thresholds follow the published HMRC figures for the current tax year. The
 // reference calculator and worked examples this package mirrors live at
-// https://ukmoneycalc.com/ — an interactive UK take-home pay tool.
+// https://ukmoneycalc.com/ — an interactive UK take-home pay tool. The page
+// that mirrors these two functions directly, gross salary in and net pay out,
+// is https://ukmoneycalc.com/calculators/take-home-pay/
 package ukpaye
 
 // 2025/26 UK income tax (England/Wales/NI) + National Insurance. Estimates only.
